@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #77000f;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.menu {
+    width: 900px;
+    background: #7b0015;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.top {
+    background: #f5c100;
+    padding: 40px;
+    position: relative;
+}
+
+.logo {
+    font-size: 28px;
+    color: #7b0015;
+    font-weight: bold;
+}
+
+.toph1 {
+    margin-top: 20px;
+    color: #7b0015;
+    font-size: 60px;
+    line-height: 60px;
+}
+
+.top h1 span {
+    font-size: 40px;
+    font-family: "Brush Script MT", cursive;
+}
+
+.top strong {
+    color: white;
+}
+
+.offer {
+    position: absolute;
+    bottom: 30px;
+    right: 300px;
+    background: #7b0015;
+    color: white;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.left {
+    width: 55%;
+    padding: 40px;
+}
+
+.category {
+    margin-bottom: 40px;
+}
+
+.categoryh2 {
+   color: rgb(123, 0, 21);
+    display: inline-block;
+    margin-bottom: 20px;
+    background: rgb(245, 193, 0);
+    padding: 8px 25px;
+    border-radius: 5px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+    border-bottom: 1px dashed #d59a00;
+    padding-bottom: 5px;
+}
+
+.right {
+    position: absolute;
+    top: 80px;
+    right: 30px;
+    width: 280px;
+}
+
+.right img {
+    width: 100%;
+    border-radius: 50px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.footer {
+    background: #690011;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    font-size: 18px;
+}
